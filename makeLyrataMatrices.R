@@ -6,8 +6,8 @@ library(popbio)
 vitalRates<-data.frame() #First we make an empty data.frame to store everything
 
 for(visit in c("2005-2007","2022-2025")){ #We then loop over the two visits.
-rawData<-read.csv("data/rawDataInclEnv.csv") #Load the rawData
-popRates<-rbind(read.csv("data/populationRates2022-2025Pop.csv"),read.csv("data/populationRates2005-2007Pop.csv")) #Load the IPM population rates to get est. rates
+rawData<-read.csv("https://raw.githubusercontent.com/MaartenPostuma/MPM_tutorial_lyrata/refs/heads/main/data/rawDataInclEnv.csv") #Load the rawData
+popRates<-rbind(read.csv("https://raw.githubusercontent.com/MaartenPostuma/MPM_tutorial_lyrata/refs/heads/main/data/populationRates2022-2025Pop.csv"),read.csv("https://raw.githubusercontent.com/MaartenPostuma/MPM_tutorial_lyrata/refs/heads/main/data/populationRates2005-2007Pop.csv")) #Load the IPM population rates to get est. rates
 colnames(popRates)[1]<-"population"  #Consequent use of camelScript
 rawData<-rawData[rawData$visit==visit,] #Subset the rawData based on the visit
 popRates<-popRates[popRates$visit==visit,]

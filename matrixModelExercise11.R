@@ -16,8 +16,8 @@
 
 
 # First we load a data.frame which contains a column specifying the population, season, starting class, ending class, value for that vital rate, name of the vital rate and the visit
-
-allTransitions<-read.csv("https://www.dropbox.com/scl/fi/mw9wor66hce6f3aea9tsm/allTransitionsLyrata.csv?rlkey=qtd3o2njsi5vve6aar54giwiz&dl=1") 
+library(popdemo)
+allTransitions<-read.csv("https://raw.githubusercontent.com/MaartenPostuma/MPM_tutorial_lyrata/refs/heads/main/data/vitalRatesLyrata.csv") 
 
 
 #Secondly we make a function to extract the data from the data.frame and convert the vital rates in to a matrix.
